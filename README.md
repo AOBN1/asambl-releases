@@ -15,7 +15,7 @@ asambl is a private weekly planner for Mac and Windows, with a phone companion i
 
 macOS 13 (Ventura) or later, Apple Silicon and Intel. Windows 10 or 11, x64.
 
-21 days free, no card. Then $15 a month or $135 a year.
+Free, with no card, no account and no trial.
 
 ## What this repo is
 
